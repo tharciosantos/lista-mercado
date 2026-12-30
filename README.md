@@ -1,6 +1,6 @@
 # Lista de Mercado
 
-Aplicação web progressiva (PWA) para criação, organização e acompanhamento de compras no supermercado. O projeto organiza os itens pelos corredores e setores da loja, calcula o progresso em tempo real, auto-categoriza produtos ao digitar, permite compras 100% offline e exporta a lista agrupada por setor diretamente para o WhatsApp.
+Aplicação web progressiva (PWA) para criação, organização e acompanhamento de compras no supermercado. O projeto organiza os itens pelos corredores e setores da loja, calcula o progresso em tempo real, auto-categoriza produtos ao digitar, permite editar a lista offline após o primeiro acesso e exporta a lista agrupada por setor diretamente para o WhatsApp.
 
 ## Status do projeto
 
@@ -20,6 +20,15 @@ Com uma interface mobile-first e lógica focada no dia a dia, a aplicação orde
 - **Repositório:** [https://github.com/tharciosantos/lista-mercado](https://github.com/tharciosantos/lista-mercado)
 
 ![Tela principal do Lista de Mercado](public/screenshot.PNG)
+
+## Como testar sem conexão
+
+1. Abra a aplicação publicada com internet, aguarde o carregamento e recarregue a página para que o serviço de cache assuma o controle.
+2. Adicione dois produtos e ative o modo avião.
+3. Marque um item, adicione outro e recarregue a página. Confira se os itens e o progresso permanecem no mesmo navegador.
+4. Reconecte o aparelho para enviar a lista pelo WhatsApp.
+
+A lista fica no `localStorage` do navegador. Limpar os dados do site pode apagar os itens. Outros aparelhos não recebem as alterações automaticamente.
 
 ## Funcionalidades implementadas
 
@@ -59,7 +68,7 @@ Com uma interface mobile-first e lógica focada no dia a dia, a aplicação orde
 ### Progressive Web App (PWA Offline-First)
 
 - Manifest configurado com tema esmeralda (`#059669`), modo standalone e suporte a tela cheia.
-- Service Worker gerado com precaching de assets para uso 100% offline.
+- Service Worker gerado com precaching de assets para uso offline após o primeiro carregamento.
 - Ícones em alta resolução para instalação nativa no Android, iOS e desktop.
 
 ## Tecnologias utilizadas
